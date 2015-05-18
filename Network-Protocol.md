@@ -11,4 +11,4 @@ Sent from client to server. Asks to be identified as `name`. `name` should be be
 ## validatename
 Send from server to client. Response to [requestname](##requestname). `valid` is a boolean, indicating whether or not the name is accepted. If `valid` is False, `reason` indicates why the name was rejected.
 
-`reason` is currently one of ["length", "chartype", "inuse"].
+`reason` is currently one of ["regex", "inuse"].
