@@ -23,4 +23,4 @@ Sent from server to client. `map` is the serialized map object.
 Sent from client to server. `updates` is a list of objects of the form `{tick: #, inputs, []}`. `tick` is the client tick for those inputs, and `inputs` is a list of inputs for that tick. The objects should be sorted by `tick` such that the smallest `tick` is first.
 
 ## gameupdates
-Sent from server to client. Contains updates about the current game state. `clientTick` is tick on the client that the update is for (the tick of the last action received by the server from the client for that tick). `playerUpdates` is a list of serialized player objects.
+Sent from server to client. Contains updates about the current game state. `updateTick` is tick on the client that the update is for (the tick of the last action received by the server from the client for that tick). `playerUpdates` is a list of serialized player objects.
