@@ -12,3 +12,15 @@ Sent from client to server. Asks to be identified as `name`. `name` should be be
 Send from server to client. Response to [requestname](##requestname). `valid` is a boolean, indicating whether or not the name is accepted. If `valid` is False, `reason` indicates why the name was rejected.
 
 `reason` is currently one of ["regex", "inuse"].
+
+## joingame
+Sent from client to server. A temporary packet used to join the single game on the server. No fields.
+
+## setmap
+Sent from server to client. `map` is the serialized map object.
+
+## inputupdates
+Sent from client to server. `updates` is a list of objects of the form `{tick: #, inputs, []}`. `tick` is the client tick for those inputs, and `inputs` is a list of inputs for that tick.
+
+## gameupdates
+Sent from server to client. Contains updates about the current game state. `clientTick` is tick on the client that the update is for (the tick of the last action received by the server from the client for that tick). `playerUpdates` is a list of serialized player objects.
